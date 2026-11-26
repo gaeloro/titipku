@@ -1,5 +1,5 @@
-<!-- Draf README repo untuk proyek L148 (TitipKu MVP) — PERSIAPAN L151.
-     Sumber: exercises/L148 (SPESIFIKASI.md, backend/app.py, tests/). -->
+
+     
 
 # TitipKu — Penitipan Barang Tanpa Buku Kertas
 
@@ -42,6 +42,6 @@ dengan biaya otomatis.
 
 ## Demo / kode
 
-- Demo: <tautan deploy — placeholder; saat ini berjalan lokal sebagai
-  service di mesin pengembangan>
-- Kode: <tautan repo GitHub — placeholder, isi setelah repo dibuat>
+- Demo: berjalan lokal sebagai service — `cd backend && python -m uvicorn app:app --port 8000`, lalu buka http://127.0.0.1:8000
+  
+- Kode: https://github.com/gaeloro/titipku
