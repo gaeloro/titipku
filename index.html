@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TitipKu — Penitipan Barang</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 640px; padding: 0 1rem; }
+  section { border: 1px solid #ccc; border-radius: 8px; padding: 1rem; margin-bottom: 1rem; }
+  label { display: block; margin: .5rem 0; }
+  input, select, button { font: inherit; padding: .4rem; }
+  table { width: 100%; border-collapse: collapse; }
+  td, th { border-bottom: 1px solid #ddd; padding: .4rem; text-align: left; }
+  .tersembunyi { display: none; }
+  #pesan { min-height: 1.2em; color: #065; }
+</style>
+</head>
+<body>
+<h1>TitipKu</h1>
+<p id="pesan" role="status"></p>
+
+<section id="kotak-auth">
+  <h2>Masuk / Daftar</h2>
+  <label>Email <input id="email" type="email" autocomplete="username"></label>
+  <label>Kata sandi <input id="sandi" type="password" autocomplete="current-password"></label>
+  <button id="tombol-daftar">Daftar</button>
+  <button id="tombol-masuk">Masuk</button>
+</section>
+
+<section id="kotak-titip" class="tersembunyi">
+  <h2>Titipkan Barang</h2>
+  <label>Nama barang <input id="nama-barang" type="text"></label>
+  <label>Ukuran
+    <select id="ukuran">
+      <option value="kecil">Kecil — Rp2.000/jam</option>
+      <option value="sedang" selected>Sedang — Rp4.000/jam</option>
+      <option value="besar">Besar — Rp7.000/jam</option>
+    </select>
+  </label>
+  <button id="tombol-titip">Check-in Titipan</button>
+  <h3>Titipan Saya</h3>
+  <table>
+    <thead><tr><th>Kode</th><th>Barang</th><th>Ukuran</th><th>Status</th><th>Biaya</th><th></th></tr></thead>
+    <tbody id="daftar-titipan"></tbody>
+  </table>
+  <div id="kotak-admin" class="tersembunyi">
+    <h3>Ringkasan Admin</h3>
+    <pre id="ringkasan"></pre>
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
